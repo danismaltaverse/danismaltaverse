@@ -29,8 +29,6 @@ Through innovation, Danism Altaverse creates immersive and interactive digital p
 - **Web Design & Development** - Crafting beautiful, responsive digital experiences
 - **Intranet Solutions** - Developing secure internal platforms
 - **AI Integration** - Implementing intelligent systems
-- **Virtual Reality** - Creating immersive experiences
-- **Blockchain Technology** - Delivering secure, transparent solutions
 
 ## Mission
 
