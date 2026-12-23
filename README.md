@@ -56,12 +56,12 @@ Danism Altaverse is always open to collaborations, especially with individuals o
 
 ## 📊 GitHub Stats
 
-![](https://github-readme-stats.vercel.app/api?username=danism-altaverse&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=danism-altaverse&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.vercel.app/api?username=danismaltaverse&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://github-readme-streak-stats.herokuapp.com/?user=danismaltaverse&theme=dark&hide_border=false)<br/>
 
 ### 🔝 Top Contributed Repositories
 
-![](https://github-contributor-stats.vercel.app/api?username=danism-altaverse&limit=5&theme=dark&combine_all_yearly_contributions=true)
+![](https://github-contributor-stats.vercel.app/api?username=danismaltaverse&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
 ---
 
@@ -71,6 +71,6 @@ Danism Altaverse is always open to collaborations, especially with individuals o
 
 ⭐ Star the repositories if you find them helpful!
 
-[![](https://visitcount.itsvg.in/api?id=danism-altaverse&icon=0&color=0)](https://visitcount.itsvg.in)
+[![](https://visitcount.itsvg.in/api?id=danismaltaverse&icon=0&color=0)](https://visitcount.itsvg.in)
 
 </div>
